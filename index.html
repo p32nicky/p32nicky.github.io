@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cube Twist 3D</title>
+<meta name="description" content="Eleven twisty puzzles in real 3D, with a speedcube timer that only records the solves you earn.">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #07090f;
+    --card: #11141d;
+    --line: #232838;
+    --text: #ecedf2;
+    --dim: #9aa1b4;
+    --gold: #ffc648;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 4rem 1rem 5rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 2.4rem; margin: 0 0 .3rem; letter-spacing: -.02em; }
+  .tag { color: var(--gold); font-weight: 600; margin: 0 0 2rem; }
+  h2 { font-size: 1.1rem; margin: 2.6rem 0 .8rem; color: var(--gold); }
+  p { color: var(--dim); }
+  ul { padding-left: 1.1rem; color: var(--dim); }
+  li { margin: .3rem 0; }
+  .grid {
+    display: grid; gap: .6rem; padding: 0; margin: 0; list-style: none;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  }
+  .grid li {
+    background: var(--card); border: 1px solid var(--line); border-radius: .6rem;
+    padding: .7rem .9rem; margin: 0; color: var(--text); font-size: .95rem;
+  }
+  .grid span { display: block; color: var(--dim); font-size: .8rem; }
+  a { color: var(--gold); }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.4rem; border-top: 1px solid var(--line);
+    color: var(--dim); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Cube Twist 3D</h1>
+  <p class="tag">Eleven puzzles, one timer.</p>
+
+  <p>Eleven twisty puzzles rendered in real 3D on iPhone, with a speedcube timer that
+  only records the solves you earn. Drag across a face and the layer under your finger
+  turns the way you pushed it. No notation to memorise.</p>
+
+  <h2>The puzzles</h2>
+  <ul class="grid">
+    <li>Pocket Cube <span>2x2x2</span></li>
+    <li>Classic Cube <span>3x3x3</span></li>
+    <li>Master Cube <span>4x4x4</span></li>
+    <li>Professor Cube <span>5x5x5</span></li>
+    <li>Cube Six <span>6x6x6</span></li>
+    <li>Cube Seven <span>7x7x7</span></li>
+    <li>Void Cube <span>Holey 3x3</span></li>
+    <li>Floppy Cube <span>3x3x1</span></li>
+    <li>Domino <span>3x2x3</span></li>
+    <li>Tower Cube <span>2x3x2</span></li>
+    <li>Brick <span>3x4x3</span></li>
+  </ul>
+
+  <h2>What else is in there</h2>
+  <ul>
+    <li>Fifteen seconds of inspection, then a clock that stops the instant it is solved</li>
+    <li>Best, mean, average of 5 and average of 12, kept per puzzle</li>
+    <li>A daily challenge: one scramble a day, the same for everyone</li>
+    <li>Thirty-nine algorithms and ten patterns, each animated on a preview cube</li>
+    <li>Separate player profiles and a colour-blind safe sticker palette</li>
+  </ul>
+
+  <h2>Support</h2>
+  <p>Questions, bugs or feedback reach the developer directly through the
+  <strong>Report a Problem</strong> link on the app's App Store page.</p>
+
+  <h2>Privacy</h2>
+  <p>Solve times, player names and settings stay on your iPhone. There is no account and
+  no sign-in, and the app is fully playable offline. Ads are served by Google AdMob, which
+  collects data for advertising purposes. The full policy is here:
+  <a href="https://p32nicky.github.io/cubetwist-privacy/">Privacy Policy</a>.</p>
+
+  <footer>
+    Cube Twist 3D &middot; Droid Dev Solutions
+  </footer>
+
+</div>
+</body>
+</html>
