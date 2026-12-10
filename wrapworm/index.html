@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrapworm: snake on a cube</title>
+<meta name="description" content="A cartoon snake game that wraps around 3D worlds. Eat berries, grow longer, and every few berries the world turns into a new shape. Free on iPhone.">
+<meta property="og:title" content="Wrapworm">
+<meta property="og:description" content="Snake, wrapped around a cube. Then a tower, a ring, a bridge...">
+<meta property="og:image" content="https://p32nicky.github.io/wrapworm/og.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { --ink: #2a1f5a; --sky: #5b9eff; --pink: #ff5ea8; --grass: #8fe36b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 18px/1.6 ui-rounded, "SF Pro Rounded", "Nunito", -apple-system, "Segoe UI", sans-serif;
+         color: var(--ink); background: linear-gradient(#4f8cff, #bfe2ff 60%, #eaf6ff) fixed; }
+  header { text-align: center; padding: 64px 20px 24px; color: #fff; }
+  header img { width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 10px 30px #0003; }
+  h1 { font-size: 56px; line-height: 1; margin: 22px 0 8px; font-weight: 900; letter-spacing: .02em;
+       -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; text-shadow: 0 5px 0 var(--ink); }
+  .tag { font-size: 20px; font-weight: 700; text-shadow: 0 2px 0 #0003; }
+  .badge { display: inline-block; margin-top: 22px; padding: 14px 26px; border-radius: 999px; background: var(--ink);
+           color: #fff; font-weight: 800; text-decoration: none; border: 3px solid #fff; }
+  .shots { display: flex; gap: 18px; justify-content: center; padding: 26px 16px 8px; overflow-x: auto; }
+  .shots img { width: 230px; border-radius: 26px; border: 4px solid var(--ink); box-shadow: 0 10px 0 #2a1f5a33; flex: none; }
+  main { max-width: 720px; margin: 0 auto; padding: 18px 22px 40px; }
+  .card { background: #fff; border: 4px solid var(--ink); border-radius: 26px; padding: 8px 28px 18px; margin: 26px 0;
+          box-shadow: 0 8px 0 #2a1f5a22; }
+  h2 { font-size: 26px; font-weight: 900; margin: 18px 0 6px; }
+  ul { padding-left: 1.2em; } li { margin: .25em 0; }
+  a { color: #c2186b; font-weight: 700; }
+  footer { text-align: center; font-size: 15px; padding: 10px 20px 40px; }
+  @media (max-width: 520px) { h1 { font-size: 44px; } .shots img { width: 180px; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="Wrapworm app icon: a purple worm crawling over a green cube">
+  <h1>WRAPWORM</h1>
+  <div class="tag">Snake, wrapped around a whole world.</div>
+  <span class="badge">Coming soon to iPhone</span>
+</header>
+
+<div class="shots">
+  <img src="shot1.jpg" alt="The worm crawling over the edge of a grassy cube toward a cherry">
+  <img src="shot2.jpg" alt="A new world: the cube becomes a different shape">
+  <img src="shot3.jpg" alt="A long worm wrapped around a sandy world">
+</div>
+
+<main>
+  <div class="card">
+    <h2>How to play</h2>
+    <p>Tap the left or right side of the screen to turn. Your worm crawls over every edge and around
+    every corner of a little 3D world. Eat berries to grow, and don't bite your own tail.</p>
+    <ul>
+      <li><b>Worlds that change.</b> Fill the berry count and the world turns into a new shape: balls, domes, donuts, pills, towers, stairs, rings, bridges and crosses, tiny to huge.</li>
+      <li><b>Endless levels.</b> Every world is generated, and every one is checked so it can always be finished.</li>
+      <li><b>Bonus snacks.</b> Grab gems, cheese and a runaway mouse for extra points before they vanish.</li>
+      <li><b>Easy on the eyes.</b> The camera follows smoothly and never spins the world around you.</li>
+    </ul>
+  </div>
+
+  <div class="card" id="support">
+    <h2>Support</h2>
+    <p>Questions, problems or ideas? Email <a href="mailto:nickdavies100@gmail.com">nickdavies100@gmail.com</a>
+    and we'll get back to you.</p>
+    <p><b>Tips:</b> sound and vibration can be switched off on the title screen. If you're in the EEA, UK or
+    Switzerland, your ad choices are under the <b>Privacy</b> button on the title screen.</p>
+  </div>
+
+  <div class="card">
+    <h2>Privacy</h2>
+    <p>No accounts, no sign-up. Wrapworm shows ads from Google AdMob. Read the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</main>
+<footer>&copy; 2026 Wrapworm</footer>
+</body>
+</html>
